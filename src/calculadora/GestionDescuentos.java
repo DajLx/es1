@@ -6,11 +6,16 @@ package calculadora;
 
 /**
  *
- * @author dam
+ * @author dam123
  */
 public class GestionDescuentos {
 
     public float precioFinal(float precio) {
         return precio * 0.9f;
+
+    }
+
+    public void metodo() {
+        System.out.println("hola");
     }
 }
